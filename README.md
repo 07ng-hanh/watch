@@ -213,6 +213,5 @@ File nguồn: [`watch.kicad_pcb`](./watch.kicad_pcb) *(KiCad 9.0)*
 1. **Kết nối màn hình OLED 0.96 inch:** PCB hiện chưa có header riêng cho OLED; khi lắp ráp hoặc ở phiên bản kế tiếp cần câu/bổ sung 4 pad cho bus I2C (`+3V3`, `GND`, `SCL`, `SDA`).
 2. **Chân I2C trên ESP-12F (`GPIO9`/`GPIO10`):** Hiện `SCL` và `SDA` dùng chân 11/12 của module ESP-12F. Trên ESP8266, các chân này dùng chung với SPI flash chế độ `QIO`, nên firmware cần biên dịch ở chế độ **`DIO`/`DOUT`** (hoặc ở bản rev sau cân nhắc chuyển I2C sang `GPIO4`/`GPIO5` để dùng ổn định hơn).
 3. **Đồng bộ Schematic ↔ PCB cần kiểm tra trước khi đặt mạch:**
-   - Trong [`sch.png`](./sch.png), hai nhãn khung văn bản **`BPM/SPO2 sensor`** và **`ACCELEROMETER SENSOR`** đang đặt hoán đổi vị trí nhau (`U2: MMA8452QT` nằm trong khung ghi BPM/SPO2 và `U3: MAX30102` nằm trong khung ghi Accelerometer).
    - Net `RST` trên PCB đang hiển thị tên `/<NO NET>` tại `U1.1`, `R6.2` và `TP7.1` — nên kiểm tra lại nhãn net và chạy **Update PCB from Schematic** + **DRC/ERC**.
    - Pad test pin dương `TP3` hiện gắn với `C6.2` (`Net-(C6-Pad2)`) thay vì nối trực tiếp vào `/VBAT`; cần xác nhận lại kết nối trên schematic trước khi xuất Gerber.

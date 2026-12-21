@@ -4702,7 +4702,7 @@
 	)
 	(text "BPM/SPO2 sensor"
 		(exclude_from_sim no)
-		(at 58.42 68.834 0)
+		(at 150.622 84.328 0)
 		(effects
 			(font
 				(size 3.81 3.81)
@@ -4722,7 +4722,7 @@
 	)
 	(text "ACCELEROMETER SENSOR"
 		(exclude_from_sim no)
-		(at 150.622 84.328 0)
+		(at 58.42 68.834 0)
 		(effects
 			(font
 				(size 3.81 3.81)
